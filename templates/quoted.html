@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Log In
+{% endblock %}
+
+{% block main %}
+    <h1>Name: {{value.name}}</h1>
+    <h1>Symbol: {{value.symbol}}</h1>
+    <h1>Price: {{value.price | usd}}</h1>
+{% endblock %}

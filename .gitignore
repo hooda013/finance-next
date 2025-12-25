@@ -1,0 +1,16 @@
+# Python caches (auto-generated)
+__pycache__/
+*.pyc
+
+# Your local virtual environment folder
+.venv/
+
+# Local runtime state (should NOT be committed)
+finance.db
+flask_session/
+
+# Environment variables (secrets)
+.env
+
+# macOS junk
+.DS_Store
